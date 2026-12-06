@@ -35,10 +35,19 @@ LIMITS (honest notes)
   - Not tested on real devices or browsers; only the parser, date inference and EXIF reader were checked in Node. The MP4 reader is untested.
 
 LOADING (large collections / slow internet)
-  - Only rows near the screen exist. The visible rows load first, then the direction you are scrolling, then the other side.
-    At most 6 downloads run at once (3 on slow or data-saver connections).
-  - Rows scrolled far away are removed and their downloads cancelled and released, so memory stays low. The browser's own
-    HTTP disk cache is controlled by the browser; a website cannot clear it.
-  - Photos first show a tiny blurred preview, then switch to the full original when it finishes loading. The preview comes
-    from the free wsrv.nl resizing service; if it is unreachable, blocked or the file is private/local, that step is skipped
-    and the original loads directly. Progressive JPEGs also draw progressively on their own.
+  - Only rows near the screen exist. Visible rows load first, then the direction you scroll, then the other side.
+    Photos in view get fetchpriority=high, others low. While you fling-scroll, new downloads wait until you slow down.
+  - Concurrency adapts: 6 downloads normally, 3 on 3G or a measured slow link, 2 on 2G/Data Saver. Chrome/Edge report the
+    connection type; Safari/Firefox do not, so there the gallery measures its own load times instead.
+  - On 2G, Data Saver or a very slow link: videos show a play tile instead of a preview, YouTube uses its smallest
+    thumbnail, and background date reading is paused.
+  - Stalled downloads are cancelled after 20 s (45 s when slow) and retried; failed photos get one retry.
+  - Rows scrolled far away are removed and their downloads cancelled and released. The browser's own disk cache is
+    controlled by the browser; a website cannot clear it.
+  - Videos: only the FIRST FRAME is used. The frame is copied into a small 192px picture and the video download is then
+    cancelled. 150 recent previews are kept in memory so scrolling back is instant. Many browsers ignore
+    preload="metadata" and download the whole file, so cancelling is the reliable way. Without HTTP Range support on the
+    host, the first part of the file still has to arrive before the frame can be shown; MP4 files with the "moov" header
+    at the start (faststart) show their first frame fastest.
+  - Photos load as originals. A website cannot shrink a photo before downloading it, so very large photos stay slow on
+    slow links; smaller image files are the only fix.
