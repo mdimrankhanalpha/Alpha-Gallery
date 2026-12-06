@@ -11,3 +11,8 @@
 # then the filename, otherwise from the closest dated item.
 # A link ending in .txt loads another list in this same format (for very large collections).
 # One long video from parts: put parts on one line separated by " ++ ".
+https://youtu.be/VIV3nS7KRok?si=nQboQaBHtGBDezPq
+$date 2026-12-06T12:56:00+60:00$
+https://github.com/PythonAlpha/solid-parakeet/blob/main/IMG-20261130-WA0001.jpg
+$
+https://github.com/PythonAlpha/solid-parakeet/blob/main/IMG_20261204_005012.jpg
