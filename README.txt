@@ -51,3 +51,9 @@ LOADING (large collections / slow internet)
     at the start (faststart) show their first frame fastest.
   - Photos load as originals. A website cannot shrink a photo before downloading it, so very large photos stay slow on
     slow links; smaller image files are the only fix.
+
+YOUTUBE
+  YouTube links play inside the gallery at full size (use the player's own fullscreen button for true fullscreen).
+  Long videos, live replays and Shorts work. Playback uses YouTube's official embedded player, so it needs internet and
+  works only for videos whose owner allows embedding. Private, removed, age-restricted or embedding-disabled videos show a
+  message with an "Open on YouTube" link. A website cannot play or download YouTube videos any other way.

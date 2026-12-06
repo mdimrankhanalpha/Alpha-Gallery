@@ -136,11 +136,18 @@ function closeV(){stop();V.hidden=true;vi=-1;if(opener&&opener.isConnected)opene
 const msg=t=>{const m=el('div','msg');m.textContent=t;return m};
 function show(r,b){const u=r.u[0];
 if(r.type=='image'){const m=el('img');m.alt=r.name;m.onerror=()=>{m.remove();b.append(msg('Image unavailable'))};m.src=u;b.append(m);return()=>m.removeAttribute('src')}
-if(r.type=='youtube'){const f=el('iframe');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=r.name;f.src=`https://www.youtube-nocookie.com/embed/${r.yt}?autoplay=1&rel=0`;b.append(f);
-const a=el('a','bt');a.href=`https://www.youtube.com/watch?v=${r.yt}`;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open on YouTube';a.style.marginTop='12px';b.append(a);return()=>f.removeAttribute('src')}
+if(r.type=='youtube')return ytP(r,b);
 if(r.type=='video')return r.seg?segP(r,b):vidP(r,b);
 if(r.type=='audio')return audP(r,b);
 const c=el('div','dc'),x=el('b'),n=el('div'),a=el('a');x.textContent=(pathOf(u).split('.').pop()||'file').slice(0,4).toUpperCase();n.textContent=r.name;a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open';c.append(x,n,a);b.append(c);return null}
+let ytQ=null,ytFail=0;
+function ytReady(cb){if(window.YT&&YT.Player)return cb();if(ytFail)return cb(1);if(!ytQ){ytQ=[];const s=el('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>{ytFail=1;const q=ytQ;ytQ=null;q.forEach(f=>f(1))};window.onYouTubeIframeAPIReady=()=>{const q=ytQ;ytQ=null;q.forEach(f=>f())};document.head.append(s)}ytQ.push(cb)}
+function ytP(r,b){const box=el('div','yt'+(/\/shorts\//.test(r.u[0])?' ys':'')),slot=el('div');box.append(slot);b.append(box);let pl=null,gone=0,go0=0;
+const fallback=()=>{const f=el('iframe');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=r.name;f.src=`https://www.youtube-nocookie.com/embed/${r.yt}?autoplay=1&rel=0&playsinline=1`;box.replaceChildren(f)};
+const blocked=()=>{const a=el('a','bt');a.href=`https://www.youtube.com/watch?v=${r.yt}`;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open on YouTube';box.replaceChildren(msg('This video cannot be played here (removed, private, or embedding disabled by its owner)'),a);box.classList.add('yb')};
+const go=bad=>{if(go0||gone)return;go0=1;if(bad)return fallback();try{pl=new YT.Player(slot,{videoId:r.yt,host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',playerVars:Object.assign({autoplay:1,playsinline:1,rel:0},/^https?:/.test(location.protocol)?{origin:location.origin}:{}),events:{onError:()=>{if(!gone)blocked()}}})}catch(x){fallback()}};
+ytReady(go);setTimeout(()=>go(1),6000);
+return()=>{gone=1;try{if(pl&&pl.destroy)pl.destroy()}catch(e){}}}
 function vidP(r,b){const m=el('video');m.controls=m.autoplay=m.playsInline=true;const u=r.u[0];
 if(/\.m3u8/i.test(u)&&!m.canPlayType('application/vnd.apple.mpegurl')){const go=()=>{if(window.Hls&&Hls.isSupported()){hl=new Hls();hl.loadSource(u);hl.attachMedia(m)}else m.src=u};
 if(window.Hls)go();else{const s=el('script');s.src='https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js';s.onload=go;s.onerror=()=>m.src=u;document.head.append(s)}}else m.src=u;

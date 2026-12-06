@@ -72,3 +72,7 @@ button{background:none;border:0;cursor:pointer}
 .gm{font-size:28px;font-weight:400;padding:26px 12px 8px}
 .d{top:8px;right:34px;bottom:auto}
 .t canvas{width:100%;height:100%;display:block;pointer-events:none}
+.yt{width:min(100%,calc((100vh - 150px)*1.7778));aspect-ratio:16/9;max-height:100%;background:#000;border-radius:6px;overflow:hidden}
+.yt.ys{width:min(100%,calc((100vh - 150px)*.5625));aspect-ratio:9/16}
+.yt iframe{width:100%;height:100%;border:0;display:block}
+.yt.yb{aspect-ratio:auto;background:none;display:grid;gap:12px;justify-items:center;text-align:center;align-content:center}
