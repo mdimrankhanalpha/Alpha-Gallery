@@ -12,6 +12,10 @@ HOSTING
   media.txt and 1file.txt are re-fetched uncached on each visit.
   GitHub "blob" links are converted to raw.githubusercontent.com links automatically.
 
+LOADING ORDER
+  Rows on screen load first (high priority), then rows above and below (low priority, slightly delayed).
+  Tiles scrolled past quickly never start loading. Date reading follows the same order: visible items first.
+
 LIMITS (honest notes)
   - No fixed item limit; the grid renders only visible rows. Real limits are your browser, host, and bandwidth.
   - Remote hosts may block hotlinking, embedding or CORS. Google Drive/Dropbox page links are not direct media links.
@@ -29,3 +33,12 @@ LIMITS (honest notes)
     EXIF for PNG/WebP/HEIC; metadata for segmented videos.
   - Tiles are square crops for fast virtualization; the viewer shows true aspect ratio.
   - Not tested on real devices or browsers; only the parser, date inference and EXIF reader were checked in Node. The MP4 reader is untested.
+
+LOADING (large collections / slow internet)
+  - Only rows near the screen exist. The visible rows load first, then the direction you are scrolling, then the other side.
+    At most 6 downloads run at once (3 on slow or data-saver connections).
+  - Rows scrolled far away are removed and their downloads cancelled and released, so memory stays low. The browser's own
+    HTTP disk cache is controlled by the browser; a website cannot clear it.
+  - Photos first show a tiny blurred preview, then switch to the full original when it finishes loading. The preview comes
+    from the free wsrv.nl resizing service; if it is unreachable, blocked or the file is private/local, that step is skipped
+    and the original loads directly. Progressive JPEGs also draw progressively on their own.
