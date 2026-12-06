@@ -2,10 +2,11 @@
 const $=s=>document.querySelector(s),G=2,HH=44,el=(t,c)=>{const e=document.createElement(t);if(c)e.className=c;return e};
 /*P*/
 const EXT={image:/\.(jpe?g|png|gif|webp|avif|bmp|svg|heic)$/i,video:/\.(mp4|webm|mov|m4v|ogv|m3u8)$/i,audio:/\.(mp3|wav|ogg|m4a|aac|flac|opus)$/i};
-const fix=u=>{u=u.trim();const m=u.match(/^https?:\/\/github\.com\/([^/]+)\/([^/]+)\/blob\/(.+?)(?:\?raw=true)?$/i);return m?`https://raw.githubusercontent.com/${m[1]}/${m[2]}/${m[3]}`:u};
+const fix=u=>{u=u.trim();if(u.indexOf('github.com/')<0)return u;const m=u.match(/^https?:\/\/github\.com\/([^/]+)\/([^/]+)\/blob\/(.+?)(?:\?raw=true)?$/i);return m?`https://raw.githubusercontent.com/${m[1]}/${m[2]}/${m[3]}`:u};
 const ytId=u=>(u.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/)||[])[1];
 const pathOf=u=>u.split(/[?#]/)[0];
-const kind=u=>ytId(u)?'youtube':EXT.image.test(pathOf(u))?'image':EXT.video.test(pathOf(u))?'video':EXT.audio.test(pathOf(u))?'audio':'doc';
+const EXM=new Map();[['image','jpg jpeg png gif webp avif bmp svg heic'],['video','mp4 webm mov m4v ogv m3u8'],['audio','mp3 wav ogg m4a aac flac opus']].forEach(a=>a[1].split(' ').forEach(e=>EXM.set(e,a[0])));
+const kind=u=>{if(u.indexOf('youtu')>=0&&ytId(u))return'youtube';const p=pathOf(u),i=p.lastIndexOf('.');return EXM.get(p.slice(i+1).toLowerCase())||'doc'};
 const okDate=(y,m,d)=>{const t=new Date(Date.UTC(y,m-1,d));return y>1900&&y<2100&&t.getUTCMonth()==m-1&&t.getUTCDate()==d};
 const safe=u=>!/^[a-z][a-z0-9+.-]*:/i.test(u)||/^https?:/i.test(u);
 const MO='jan feb mar apr may jun jul aug sep oct nov dec'.split(' ');
@@ -16,11 +17,14 @@ if(mo&&n.length==2){const y=n.find(x=>x>999),d=n.find(x=>x<=31);return y&&d?ymd(
 if(!mo&&n.length==3&&n[2]>999)return ymd(n[2],n[0],n[1]);return null}
 function parse(t){const o=[];let blk=null;t.split(/\r?\n/).forEach(l=>{l=l.trim();if(!l||l[0]=='#')return;
 if(l[0]=='$'){const x=l.replace(/^\$+|\$+$/g,'').trim();blk=x?pdate(x):null;return}
-let d=blk;const m=l.match(/^(\d{4})-(\d{2})-(\d{2})\s*\|\s*(.+)$/);if(m){d=ymd(+m[1],+m[2],+m[3]);l=m[4].trim()}
-const u=l.split(/\s\+\+\s/).map(fix).filter(x=>x&&safe(x));if(u.length)o.push({d,u})});return o}
+let d=blk;const m=l.indexOf('|')>0?l.match(/^(\d{4})-(\d{2})-(\d{2})\s*\|\s*(.+)$/):null;if(m){d=ymd(+m[1],+m[2],+m[3]);l=m[4].trim()}
+const u=(l.indexOf(' ++ ')<0?[l]:l.split(/\s\+\+\s/)).map(fix).filter(x=>x&&safe(x));if(u.length)o.push({d,u})});return o}
 function baseName(u){let n=pathOf(u).split('/').pop()||u;try{n=decodeURIComponent(n)}catch(e){}return n}
 function fileDate(u){const m=baseName(u).match(/(?:^|\D)((?:19|20)\d{2})[-_.]?(0[1-9]|1[0-2])[-_.]?(0[1-9]|[12]\d|3[01])(?:\D|$)/);return m&&okDate(+m[1],+m[2],+m[3])?`${m[1]}-${m[2]}-${m[3]}`:null}
-function resolve(items,off){const recs=items.map((it,i)=>{const seg=it.u.length>1,type=seg?'video':kind(it.u[0]);return{id:off+i,it,u:it.u,type,seg,yt:ytId(it.u[0]),date:null,ds:'none',name:type=='youtube'?'YouTube video':baseName(it.u[0])+(seg?` (${it.u.length} parts)`:''),title:'',dur:0}});dates(recs);return recs}
+class Rec{constructor(id,it,type,seg,yt){this.id=id;this.it=it;this.u=it.u;this.type=type;this.seg=seg;this.yt=yt;this.date=null;this.ds='none';this.title='';this.dur=0;this._n=null}
+get name(){return this._n!==null?this._n:(this._n=this.type=='youtube'?'YouTube video':baseName(this.u[0])+(this.seg?` (${this.u.length} parts)`:''))}
+set name(v){this._n=v}}
+function resolve(items,off){const recs=items.map((it,i)=>{const seg=it.u.length>1,u=it.u[0],t=seg?'video':kind(u);return new Rec(off+i,it,t,seg,t=='youtube'?ytId(u):undefined)});dates(recs);return recs}
 function dates(recs){const n=recs.length,A=i=>recs[i].it.d||recs[i].it.md,prev=[],next=[];let p=-1;for(let i=0;i<n;i++){if(A(i))p=i;prev[i]=p}p=-1;for(let i=n-1;i>=0;i--){if(A(i))p=i;next[i]=p}
 recs.forEach((r,i)=>{const it=r.it;let d=it.d,s='explicit';if(!d&&it.md){d=it.md;s='metadata'}if(!d){const f=fileDate(it.u[0]);if(f){d=f;s='filename'}else{const a=prev[i],b=next[i];if(a<0&&b<0){d=null;s='none'}else{const c=a<0?b:b<0?a:(i-a<b-i?a:b);d=A(c);s='inferred'}}}r.date=d;r.ds=s})}
 function exif(v){if(!v||v.byteLength<12||v.getUint16(0)!=0xFFD8)return null;let p=2;while(p+4<v.byteLength){const m=v.getUint16(p),l=v.getUint16(p+2);if(m==0xFFE1&&v.getUint32(p+4)==0x45786966)return tiff(v,p+10);if((m&0xFF00)!=0xFF00||m==0xFFDA)break;p+=2+l}return null}
