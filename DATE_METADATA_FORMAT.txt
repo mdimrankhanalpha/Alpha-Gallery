@@ -1,0 +1,20 @@
+ALPHA GALLERY - LIST AND DATE FORMAT (1file.txt, media.txt, and any linked .txt list)
+
+  $ Dec 4 2026 $        opens a dated block (month day year; also 2026-12-04 or 12/4/2026)
+  link                   every link inside gets exactly that date
+  $                      closes the block
+  link                   outside a block: undated link
+  2026-12-04 | link     single dated link (alternative)
+  # note                 comment; blank lines ignored
+  part1 ++ part2         one long video from ordered segments
+
+Date priority:
+  1. Date written in the file (block or "date | link"). Always wins.
+  2. Photo EXIF date (JPEG) or video creation date (MP4/MOV/M4V), read from the first/last bytes only.
+  3. Date in the filename (IMG_20241203_1010.jpg, 2024-12-03.png).
+  4. Closest item that has a confirmed date (explicit or metadata) by position in the same list;
+     ties go to the FOLLOWING item. Audio, YouTube and files always use this rule.
+  5. No dated item anywhere: "Undated". The current date is never used.
+Inferred dates are marked "(inferred)" in the viewer. Metadata is read in the background and the
+timeline reorders itself (scroll position kept) as dates arrive.
+Metadata needs the host to allow CORS and Range requests (GitHub Pages and raw.githubusercontent.com do).

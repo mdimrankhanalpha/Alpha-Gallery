@@ -1,0 +1,13 @@
+# ALPHA GALLERY: the only file you edit. Add links, save, publish. No code changes.
+#
+# Dated block: every link between the two $ lines gets exactly that date.
+#   $ Dec 4 2026 $
+#   https://example.com/photo.jpg
+#   https://example.com/video.mp4
+#   $
+# Date can be written like: Dec 4 2026, December 4, 2026, 12/4/2026 (month day year), or 2026-12-04.
+#
+# Links outside a block (including audio and YouTube) take their date from photo/video metadata,
+# then the filename, otherwise from the closest dated item.
+# A link ending in .txt loads another list in this same format (for very large collections).
+# One long video from parts: put parts on one line separated by " ++ ".

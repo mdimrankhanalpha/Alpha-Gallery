@@ -1,0 +1,2 @@
+# ALPHA GALLERY media list. One entry per line. Lines starting with # are ignored.
+# Format: YYYY-MM-DD | URL    or just    URL
