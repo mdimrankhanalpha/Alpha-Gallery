@@ -1,7 +1,7 @@
 # ALPHA GALLERY: the only file you edit. Add links, save, publish. No code changes.
 #
 # Dated block: every link between the two $ lines gets exactly that date.
-#   $ Dec 4 2026 $
+#   $ MM DD YYYY $
 #   https://example.com/photo.jpg
 #   https://example.com/video.mp4
 #   $
@@ -11,6 +11,95 @@
 # then the filename, otherwise from the closest dated item.
 # A link ending in .txt loads another list in this same format (for very large collections).
 # One long video from parts: put parts on one line separated by " ++ ".
+$ 12 21 2026 $
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791806398.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791809040.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791811989.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791813492.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791816455.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791818379.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791819734.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791820733.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791824176.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791824542.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791827500.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791830271.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791831779.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791834546.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791836239.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791838189.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791840058.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791841268.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791843803.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791845854.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791847322.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791848904.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791850355.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791854619.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791856015.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791858112.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791860167.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791861807.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791863518.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791866566.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791868666.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791870785.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791872798.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791873529.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791874639.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791875102.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791876072.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791877556.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791879744.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791883170.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791884623.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791886320.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791888395.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791889665.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791891080.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791893127.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791894456.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791896676.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791898845.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791901794.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791902867.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791903283.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791903707.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791908218.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791910583.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791915911.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791916139.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791917372.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791917456.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791923094.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791923880.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791925263.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791926960.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791929051.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791932510.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791940116.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791940382.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791941957.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791943480.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791944382.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791949827.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791949880.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791950976.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791955574.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791956863.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791957940.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791964358.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791968140.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791977937.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791979201.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791981980.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791981990.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791993551.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791994138.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791997328.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797791997603.jpg
+https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/Shorna%20As/FB_IMG_1797792010673.jpg
+$
 https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/IMG_20261219_220703.jpg
 https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/IMG_20261219_220709.jpg
 https://github.com/mdimrankhanalpha/Alpha-Gallery/blob/main/File/1/PC%2085957ghrffhgr8tgy8tyvhfbnvfyvbh/IMG_20261219_220712.jpg
